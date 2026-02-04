@@ -1,0 +1,48 @@
+body {
+    margin: 0;
+    padding: 0px;
+}
+
+.Form {
+    
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 28px;
+    padding: 36px;
+    border-radius: 5px;
+    max-width: 550px;
+    margin: auto;
+    background-color: rgb(232, 113, 10);
+    box-shadow: 0 2px 12px rgba(0, 0, 0, 0.133);
+    color: #ffffff;
+    margin-top: 15%;
+    box-shadow: 0 2px 12px #000
+}
+
+.Form div {
+    display: flex;
+    flex-direction: column;
+}
+
+
+.Form input {
+    border: 1px solid #ffffff;
+    padding: 8px;
+    border-radius: 4px;
+    background-color: #ffffff;
+}
+
+.Form label {
+    margin-bottom: 10px;
+    font-weight: 500;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+button {
+    padding: 12px 36px;
+    background-color: #ffffff;
+    color: rgb(232, 113, 10);
+    font-size: 1.0rem;
+    margin: auto;
+    margin-top: 80px;
+    margin-right: 250px;
+}
